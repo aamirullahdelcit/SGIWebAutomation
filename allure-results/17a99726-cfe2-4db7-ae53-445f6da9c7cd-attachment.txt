@@ -1,0 +1,2 @@
+Accept Cookies button not found, skipping.
+viewshoppingButton locator:  1

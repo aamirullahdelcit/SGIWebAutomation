@@ -1,0 +1,2 @@
+Cookies accepted.
+viewshoppingButton locator:  1
